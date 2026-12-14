@@ -1,0 +1,103 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios y Aranceles - Archivo Local</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f8fafc;
+            color: #333;
+            line-height: 1.6;
+        }
+        .contenedor {
+            max-width: 850px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            border-top: 4px solid #2b59c3;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: #0b2545;
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background-color: #0b2545;
+            color: white;
+        }
+        .btn-volver {
+            display: inline-block;
+            margin-top: 15px;
+            background-color: #0b2545;
+            color: #ffffff;
+            padding: 10px 16px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        .btn-volver:hover {
+            background-color: #1d4e89;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h2>Trámites, Servicios y Aranceles Aduaneros</h2>
+        <p>Este archivo local (<strong>servicios.html</strong>) está enlazado mediante ruta relativa desde la página principal y también puede cargarse dentro del marco integrado.</p>
+
+        <table>
+            <tr>
+                <th>Código</th>
+                <th>Trámite / Servicio</th>
+                <th>Órgano Competente</th>
+            </tr>
+            <tr>
+                <td>DUA-01</td>
+                <td>Declaración Única de Aduanas</td>
+                <td>Aduana Principal / SENIAT</td>
+            </tr>
+            <tr>
+                <td>RIF-02</td>
+                <td>Inscripción y Actualización de RIF</td>
+                <td>Gerencia de Tributos Internos</td>
+            </tr>
+            <tr>
+                <td>ARA-03</td>
+                <td>Consulta de Clasificación Arancelaria</td>
+                <td>Intendencia Nacional de Aduanas</td>
+            </tr>
+        </table>
+
+        <div id="requisitos">
+            <h3>Requisitos Básicos de Importación</h3>
+            <ul>
+                <li>Factura comercial definitiva y lista de empaque.</li>
+                <li>Documento de transporte (Conocimiento de Embarque o Guía Aérea).</li>
+                <li>Certificado de origen y permisos sanitarios según mercancía.</li>
+            </ul>
+        </div>
+
+        <!-- Enlace de retorno al archivo principal -->
+        <a href="index.html" target="_top" class="btn-volver">← Volver a la Página Principal (index.html)</a>
+    </div>
+
+</body>
+</html>

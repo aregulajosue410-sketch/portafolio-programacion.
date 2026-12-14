@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Crédito - Portal Administrativo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <h1>Sistema de Captura y Solicitud de Crédito</h1>
+        <p>Automatización de Procesos Administrativos | Proyecto Final</p>
+    </header>
+
+    <main class="contenedor">
+        <form id="formCredito" action="#" method="POST">
+            
+            <!-- SECCIÓN 1: DATOS PERSONALES -->
+            <fieldset>
+                <legend>1. Datos de Identificación del Cliente</legend>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="tipoDoc">Tipo de Documento *</label>
+                        <select id="tipoDoc" name="tipoDoc" required>
+                            <option value="">Seleccione...</option>
+                            <option value="V">V - Venezolano</option>
+                            <option value="E">E - Extranjero</option>
+                            <option value="J">J - Jurídico / Empresa</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="cedula">Número de Cédula / RIF *</label>
+                        <input type="text" id="cedula" name="cedula" placeholder="Ej: 25123456" 
+                               pattern="[0-9]{6,10}" title="Ingrese solo números (entre 6 y 10 dígitos)" required>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="nombres">Nombres y Apellidos / Razón Social *</label>
+                        <input type="text" id="nombres" name="nombres" placeholder="Ej: María Fernanda Pérez" 
+                               minlength="5" maxlength="80" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="fechaNac">Fecha de Nacimiento *</label>
+                        <input type="date" id="fechaNac" name="fechaNac" max="2008-12-31" required>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="correo">Correo Electrónico *</label>
+                        <input type="email" id="correo" name="correo" placeholder="cliente@correo.com" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono Móvil *</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 04141234567" 
+                               pattern="04(12|14|16|24|26)[0-9]{7}" 
+                               title="Formato válido: 0412, 0414, 0416, 0424 o 0426 seguido de 7 dígitos" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- SECCIÓN 2: INFORMACIÓN LABORAL Y FINANCIERA -->
+            <fieldset>
+                <legend>2. Perfil Económico y Solicitud</legend>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="actividad">Actividad Económica *</label>
+                        <select id="actividad" name="actividad" required>
+                            <option value="">Seleccione ocupación...</option>
+                            <option value="empleado">Empleado Dependiente</option>
+                            <option value="independiente">Comerciante / Independiente</option>
+                            <option value="empresa">Empresa Constituida</option>
+                            <option value="jubilado">Jubilado / Pensionado</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="ingresos">Ingresos Mensuales Estimados (USD) *</label>
+                        <input type="number" id="ingresos" name="ingresos" placeholder="Ej: 450" 
+                               min="100" max="100000" step="0.01" required>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="tipoCredito">Línea de Crédito Solicitada *</label>
+                        <select id="tipoCredito" name="tipoCredito" required>
+                            <option value="">Seleccione producto...</option>
+                            <option value="consumo">Crédito Personal / Consumo</option>
+                            <option value="microempresa">Microcrédito Comercial</option>
+                            <option value="vehiculo">Financiamiento de Vehículo</option>
+                            <option value="capital">Capital de Trabajo</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="monto">Monto a Solicitar (USD) *</label>
+                        <input type="number" id="monto" name="monto" placeholder="Mínimo 100 - Máximo 10000" 
+                               min="100" max="10000" step="10" required>
+                    </div>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="plazo">Plazo de Financiamiento *</label>
+                        <select id="plazo" name="plazo" required>
+                            <option value="">Seleccione cuotas...</option>
+                            <option value="6">6 Meses</option>
+                            <option value="12">12 Meses</option>
+                            <option value="24">24 Meses</option>
+                            <option value="36">36 Meses</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="garantia">Tipo de Garantía Ofrecida *</label>
+                        <select id="garantia" name="garantia" required>
+                            <option value="">Seleccione garantía...</option>
+                            <option value="fianza">Fianza Personal / Fiador</option>
+                            <option value="prendaria">Garantía Prendaria (Bienes/Equipos)</option>
+                            <option value="hipotecaria">Garantía Hipotecaria</option>
+                            <option value="sin_garantia">Sin Garantía (Sujeto a historial)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="campo completo">
+                    <label for="destino">Descripción del Destino de los Fondos *</label>
+                    <textarea id="destino" name="destino" rows="3" minlength="15" maxlength="300" 
+                              placeholder="Explique brevemente en qué invertirá el crédito..." required></textarea>
+                </div>
+            </fieldset>
+
+            <!-- SECCIÓN 3: DECLARACIÓN Y ENVÍO -->
+            <div class="terminos">
+                <input type="checkbox" id="acepto" name="acepto" required>
+                <label for="acepto">Declaro bajo fe de juramento que los datos suministrados son verídicos y autorizo su verificación crediticia. *</label>
+            </div>
+
+            <div class="botones">
+                <button type="submit" class="btn-enviar">Registrar Solicitud</button>
+                <button type="reset" class="btn-limpiar">Limpiar Formulario</button>
+            </div>
+
+            <div id="mensajeExito" class="alerta-exito" style="display: none;">
+                ✅ <strong>¡Solicitud registrada con éxito!</strong> Los datos del cliente han sido validados y enviados al sistema.
+            </div>
+        </form>
+    </main>
+
+    <footer class="pie">
+        <p>Desarrollado por: [Tu Nombre y Apellido] | Portafolio Digital de Programación - 2026</p>
+    </footer>
+
+    <script>
+        document.getElementById('formCredito').addEventListener('submit', function(evento) {
+            evento.preventDefault();
+            const alerta = document.getElementById('mensajeExito');
+            alerta.style.display = 'block';
+            alerta.scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
