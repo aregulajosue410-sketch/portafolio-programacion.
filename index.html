@@ -3,131 +3,214 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio Digital - Josue Aregula</title>
+    <title>Portal de Control Fiscal y Aduanero - Taller de Enlaces</title>
     <style>
+        /* Diseño institucional y navegación suave */
+        html {
+            scroll-behavior: smooth;
+        }
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f1f5f9;
-            color: #1e293b;
             margin: 0;
             padding: 0;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
         }
         header {
-            background: linear-gradient(135deg, #0f172a, #1e40af);
-            color: white;
-            padding: 2rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-        }
-        .logo-esquina {
-            width: 105px;
-            height: 105px;
-            object-fit: contain;
-            background-color: #ffffff;
-            padding: 6px;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-            flex-shrink: 0;
-        }
-        .titulo-header {
+            background-color: #0b2545;
+            color: #ffffff;
+            padding: 25px 20px;
             text-align: center;
-            flex: 1;
+            border-bottom: 4px solid #d4af37;
         }
-        .titulo-header h1 {
-            margin: 0 0 0.4rem 0;
-            font-size: 1.9rem;
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: 0.5px;
         }
-        .titulo-header p {
-            margin: 0.25rem 0;
+        header p {
+            margin: 5px 0 0;
+            font-size: 14px;
+            color: #cbd5e1;
         }
-        .contenedor {
-            max-width: 900px;
-            margin: 2rem auto;
-            padding: 0 1rem;
+        /* Menú de Navegación */
+        nav {
+            background-color: #13315c;
+            padding: 12px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
         }
-        .tarjeta {
-            background: white;
-            border-radius: 10px;
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
-            border-left: 5px solid #1e40af;
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
         }
-        .tarjeta h2 {
-            margin-top: 0;
-            color: #1e40af;
-        }
-        .boton {
-            display: inline-block;
-            background-color: #1e40af;
-            color: white;
+        nav ul li a {
+            color: #ffffff;
             text-decoration: none;
-            padding: 0.6rem 1.2rem;
-            border-radius: 6px;
-            font-weight: bold;
-            margin-top: 0.5rem;
+            padding: 8px 14px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background 0.3s;
+            display: inline-block;
         }
-        .boton:hover {
-            background-color: #1d4ed8;
+        nav ul li a:hover {
+            background-color: #1d4e89;
+        }
+        /* Etiquetas visuales por tipo de enlace */
+        .enlace-local {
+            background-color: #2b59c3;
+        }
+        .enlace-externo {
+            background-color: #b8860b;
+        }
+        .enlace-externo:hover {
+            background-color: #996515;
+        }
+        /* Contenedor Principal */
+        main {
+            max-width: 960px;
+            margin: 25px auto;
+            padding: 0 15px;
+        }
+        section {
+            background: #ffffff;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            border-left: 5px solid #0b2545;
+        }
+        h2 {
+            color: #0b2545;
+            margin-top: 0;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+        .btn-subir {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 13px;
+            color: #13315c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .btn-subir:hover {
+            text-decoration: underline;
+        }
+        /* Botones del Visor Frame */
+        .controles-frame {
+            margin-bottom: 12px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .btn-frame {
+            background-color: #0b2545;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .btn-frame:hover {
+            background-color: #1d4e89;
+        }
+        iframe {
+            width: 100%;
+            height: 280px;
+            border: 2px solid #cbd5e1;
+            border-radius: 6px;
+            background-color: #fff;
         }
         footer {
+            background-color: #0b2545;
+            color: #cbd5e1;
             text-align: center;
-            padding: 2rem;
-            color: #64748b;
-            font-size: 0.9rem;
-        }
-        @media (max-width: 650px) {
-            header {
-                flex-direction: column;
-            }
-            .logo-esquina {
-                width: 85px;
-                height: 85px;
-            }
+            padding: 15px;
+            font-size: 13px;
+            margin-top: 30px;
         }
     </style>
 </head>
-<body>
+<body id="inicio">
 
     <header>
-        <img src="logo-unipap.jfif" alt="Logo UNIPAP" class="logo-esquina">
-
-        <div class="titulo-header">
-            <h1>Portafolio Digital de Programación</h1>
-            <p>Universidad Panamericana del Puerto (UNIPAP) - FACES</p>
-            <p>Consolidación de Proyectos Web y Automatización Administrativa - Unidad 1</p>
-            <p><strong>Estudiante:</strong> Josue Aregula | <strong>C.I.:</strong> V-32.092.280</p>
-        </div>
-
-        <img src="logo-faces.jfif" alt="Logo FACES UNIPAP" class="logo-esquina">
+        <h1>PORTAL DE GESTIÓN FISCAL Y CONTROL ADUANERO</h1>
+        <p>Taller de Enlaces HTML5: Arquitectura de Navegación, Rutas e Integración de Frames</p>
     </header>
 
-    <main class="contenedor">
+    <!-- ARQUITECTURA DE NAVEGACIÓN -->
+    <nav>
+        <ul>
+            <!-- 1. Enlaces internos (Anclas dentro del mismo documento) -->
+            <li><a href="#control-fiscal">Control Fiscal (Ancla)</a></li>
+            <li><a href="#gestion-aduanera">Gestión Aduanera (Ancla)</a></li>
+            <li><a href="#marco-integrado">Visor Frame (Ancla)</a></li>
 
-        <div class="tarjeta">
-            <h2>🚀 Proyecto Final: Formulario de Solicitud de Crédito</h2>
-            <p>Formulario web interactivo en HTML5 y CSS3 con validaciones nativas, menús desplegables y captura automatizada de datos de clientes.</p>
-            <a href="proyecto-final/formulario.html" class="boton">Abrir Proyecto Final</a>
-        </div>
+            <!-- 2. Enlace a otro archivo local del sitio (Ruta relativa) -->
+            <li><a href="servicios.html" class="enlace-local">Servicios y Aranceles (Local)</a></li>
 
-        <div class="tarjeta">
-            <h2>🏀 Práctica 1: Portal Deportivo (HTML5 y CSS3)</h2>
-            <p>Desarrollo web con formato de texto, marquesina animada en CSS, listas organizadas e integración de contenido multimedia.</p>
-            <a href="practica1/index.html" class="boton">Ver Práctica 1</a>
-        </div>
+            <!-- 3. Enlaces externos hacia portales institucionales -->
+            <li><a href="http://seniat.gob.ve" target="_blank" rel="noopener noreferrer" class="enlace-externo">Portal SENIAT (Externo) ↗</a></li>
+            <li><a href="https://wcoomd.org" target="_blank" rel="noopener noreferrer" class="enlace-externo">OMA Aduanas (Externo) ↗</a></li>
+        </ul>
+    </nav>
 
-        <div class="tarjeta">
-            <h2>🔗 Práctica 2: Estructura de Navegación y Enlaces</h2>
-            <p>Sitio web multipágina interconectado mediante rutas relativas y arquitectura de directorios.</p>
-            <a href="practica2/index.html" class="boton">Ver Práctica 2</a>
-        </div>
+    <main>
+        <!-- SECCIÓN 1: ANCLA INTERNA -->
+        <section id="control-fiscal">
+            <h2>1. Control Fiscal y Tributario</h2>
+            <p>El control fiscal comprende el conjunto de mecanismos legales y administrativos destinados a verificar la correcta recaudación de los tributos nacionales, garantizando que los contribuyentes cumplan oportunamente con sus deberes formales y materiales.</p>
+            <ul>
+                <li>Fiscalización de Impuesto Sobre la Renta (ISLR) e IVA.</li>
+                <li>Verificación de libros contables y facturación legal.</li>
+                <li>Prevención de la evasión y elusión tributaria.</li>
+            </ul>
+            <a href="#inicio" class="btn-subir">↑ Volver al menú principal</a>
+        </section>
 
+        <!-- SECCIÓN 2: ANCLA INTERNA -->
+        <section id="gestion-aduanera">
+            <h2>2. Gestión y Control Aduanero</h2>
+            <p>La potestad aduanera regula la entrada, permanencia y salida de mercancías del territorio nacional, asegurando la correcta valoración arancelaria, el resguardo fronterizo y el cumplimiento de los regímenes legales aplicables al comercio exterior.</p>
+            <ul>
+                <li>Reconocimiento físico y documental de cargas internacionales.</li>
+                <li>Aplicación del Arancel de Aduanas y determinación de gravámenes.</li>
+                <li>Control de importaciones, exportaciones y tránsito aduanero.</li>
+            </ul>
+            <a href="#inicio" class="btn-subir">↑ Volver al menú principal</a>
+        </section>
+
+        <!-- SECCIÓN 3: INTEGRACIÓN DE FRAMES -->
+        <section id="marco-integrado">
+            <h2>3. Integración de Frames (Visor de Documentos)</h2>
+            <p>Este marco (<code>&lt;iframe&gt;</code>) permite visualizar archivos locales o contenidos externos directamente dentro de la arquitectura de la página principal mediante el atributo <code>target</code>:</p>
+            
+            <div class="controles-frame">
+                <a href="servicios.html" target="visor_aduanero" class="btn-frame">Cargar Archivo Local (servicios.html)</a>
+                <a href="servicios.html#requisitos" target="visor_aduanero" class="btn-frame">Ir a Requisitos dentro del Frame</a>
+            </div>
+
+            <iframe name="visor_aduanero" src="servicios.html" title="Visor de Servicios Aduaneros">
+                Su navegador no admite marcos integrados.
+            </iframe>
+
+            <br>
+            <a href="#inicio" class="btn-subir">↑ Volver al menú principal</a>
+        </section>
     </main>
 
     <footer>
-        <p>Repositorio Web Indexado - Josue Aregula | Morón, diciembre de 2026</p>
+        <p>Desarrollado para el Taller de Enlaces HTML5 | Arquitectura de Hipertextos y Frames</p>
     </footer>
 
 </body>
