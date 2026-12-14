@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Digital - Josue Aregula</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e40af);
+            color: white;
+            padding: 2rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+        .logo-esquina {
+            width: 105px;
+            height: 105px;
+            object-fit: contain;
+            background-color: #ffffff;
+            padding: 6px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            flex-shrink: 0;
+        }
+        .titulo-header {
+            text-align: center;
+            flex: 1;
+        }
+        .titulo-header h1 {
+            margin: 0 0 0.4rem 0;
+            font-size: 1.9rem;
+        }
+        .titulo-header p {
+            margin: 0.25rem 0;
+        }
+        .contenedor {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .tarjeta {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            border-left: 5px solid #1e40af;
+        }
+        .tarjeta h2 {
+            margin-top: 0;
+            color: #1e40af;
+        }
+        .boton {
+            display: inline-block;
+            background-color: #1e40af;
+            color: white;
+            text-decoration: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            font-weight: bold;
+            margin-top: 0.5rem;
+        }
+        .boton:hover {
+            background-color: #1d4ed8;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+            }
+            .logo-esquina {
+                width: 85px;
+                height: 85px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo-unipap.jfif" alt="Logo UNIPAP" class="logo-esquina">
+
+        <div class="titulo-header">
+            <h1>Portafolio Digital de Programación</h1>
+            <p>Universidad Panamericana del Puerto (UNIPAP) - FACES</p>
+            <p>Consolidación de Proyectos Web y Automatización Administrativa - Unidad 1</p>
+            <p><strong>Estudiante:</strong> Josue Aregula | <strong>C.I.:</strong> V-32.092.280</p>
+        </div>
+
+        <img src="logo-faces.jfif" alt="Logo FACES UNIPAP" class="logo-esquina">
+    </header>
+
+    <main class="contenedor">
+
+        <div class="tarjeta">
+            <h2>🚀 Proyecto Final: Formulario de Solicitud de Crédito</h2>
+            <p>Formulario web interactivo en HTML5 y CSS3 con validaciones nativas, menús desplegables y captura automatizada de datos de clientes.</p>
+            <a href="proyecto-final/formulario.html" class="boton">Abrir Proyecto Final</a>
+        </div>
+
+        <div class="tarjeta">
+            <h2>🏀 Práctica 1: Portal Deportivo (HTML5 y CSS3)</h2>
+            <p>Desarrollo web con formato de texto, marquesina animada en CSS, listas organizadas e integración de contenido multimedia.</p>
+            <a href="practica1/index.html" class="boton">Ver Práctica 1</a>
+        </div>
+
+        <div class="tarjeta">
+            <h2>🔗 Práctica 2: Estructura de Navegación y Enlaces</h2>
+            <p>Sitio web multipágina interconectado mediante rutas relativas y arquitectura de directorios.</p>
+            <a href="practica2/index.html" class="boton">Ver Práctica 2</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Repositorio Web Indexado - Josue Aregula | Morón, diciembre de 2026</p>
+    </footer>
+
+</body>
+</html>
